@@ -9,9 +9,9 @@ This is the Product Requirements Document (PRD) for the multi-threading feature.
 
 ## Quick Links
 
-- **Implementation Plan:** [Main Plan](Implementation-Plan-01-Main-Plan)
-- **Execution Checklist:** [Checklist](Implementation-Plan-04-Execution-Checklist)
-- **Technical Guide:** [Implementation Guide](Implementation-Plan-03-Implementation-Guide)
+- **Implementation Plan:** [Main Plan](Implementation-Plan/01-Main-Plan)
+- **Execution Checklist:** [Checklist](Implementation-Plan/04-Execution-Checklist)
+- **Technical Guide:** [Implementation Guide](Implementation-Plan/03-Implementation-Guide)
 
 ## Product Overview
 
@@ -43,9 +43,9 @@ The PlantUML Generator CLI processes library definitions and diagrams through mu
 
 ## Implementation
 
-See the **[Main Implementation Plan](Implementation-Plan-01-Main-Plan)** for complete 4-phase implementation with 24 detailed tasks.
+See the **[Main Implementation Plan](Implementation-Plan/01-Main-Plan)** for complete 4-phase implementation with 24 detailed tasks.
 
 ---
 
 **Status:** PRD Complete - Ready for Implementation Planning  
-**Next:** Begin [Main Plan](Implementation-Plan-01-Main-Plan)
+**Next:** Begin [Main Plan](Implementation-Plan/01-Main-Plan)

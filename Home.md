@@ -16,11 +16,11 @@ Welcome to the PlantUML Generator project wiki.
 Implementing a unified multi-threading framework to parallelize work across CLI commands.
 
 - [Multi-Thread PRD](Multi-Thread-PRD) - Product requirements
-- [Implementation Plan Index](Implementation-Plan-00-Index) - Full implementation plan with 4 phases and 24 tasks
-  - [Main Plan](Implementation-Plan-01-Main-Plan) - Complete plan
-  - [Executive Summary](Implementation-Plan-02-Executive-Summary) - Quick reference
-  - [Implementation Guide](Implementation-Plan-03-Implementation-Guide) - Technical details
-  - [Execution Checklist](Implementation-Plan-04-Execution-Checklist) - Task checklist
+- [Implementation Plan Index](Implementation-Plan/00-Index) - Full implementation plan with 4 phases and 24 tasks
+  - [Main Plan](Implementation-Plan/01-Main-Plan) - Complete plan
+  - [Executive Summary](Implementation-Plan/02-Executive-Summary) - Quick reference
+  - [Implementation Guide](Implementation-Plan/03-Implementation-Guide) - Technical details
+  - [Execution Checklist](Implementation-Plan/04-Execution-Checklist) - Task checklist
 
 **Target Performance:**
 - 40%+ execution time reduction for library generate
