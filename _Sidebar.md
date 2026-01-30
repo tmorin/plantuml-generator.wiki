@@ -7,18 +7,14 @@
 - Installation
 - Usage
 
-## Implementation Plans
+## Multi-Threading Feature
 
-- **Multi-Threading Implementation**
-  - [Plan Index](Implementation-Plan/00-Index)
-  - [Main Plan](Implementation-Plan/01-Main-Plan)
-  - [Executive Summary](Implementation-Plan/02-Executive-Summary)
-  - [Implementation Guide](Implementation-Plan/03-Implementation-Guide)
-  - [Execution Checklist](Implementation-Plan/04-Execution-Checklist)
-
-## Requirements & Design
-
-- [Multi-Thread PRD](Multi-Thread-PRD)
+- **[Multi-Thread Hub](Multi-Thread/00-Index)**
+  - [PRD](Multi-Thread/01-Multi-Thread-PRD)
+  - [Implementation Plan](Multi-Thread/02-Main-Plan)
+  - [Executive Summary](Multi-Thread/03-Executive-Summary)
+  - [Implementation Guide](Multi-Thread/04-Implementation-Guide)
+  - [Execution Checklist](Multi-Thread/05-Execution-Checklist)
 
 ## Development
 
