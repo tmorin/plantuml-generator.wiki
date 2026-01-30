@@ -1,10 +1,8 @@
-# PlantUML Generator Wiki
-
 Welcome to the PlantUML Generator project wiki.
 
-## 📋 Active Projects
+# 📋 Active Projects
 
-### 🚀 Multi-Threading Implementation
+## 🚀 Multi-Threading Implementation
 
 Implementing a unified multi-threading framework to parallelize work across CLI commands.
 

@@ -1,10 +1,8 @@
-# PlantUML Generator Wiki
-
-## Documentation
+# Documentation
 
 - [Home](Home)
 
-## Multi-Threading Feature
+# Multi-Threading Feature
 
 - **[Multi-Thread Hub](Multi-Thread/00-Index)**
   - [PRD](Multi-Thread/01-Multi-Thread-PRD)
