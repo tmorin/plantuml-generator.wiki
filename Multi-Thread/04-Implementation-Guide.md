@@ -2,14 +2,6 @@
 
 Detailed technical implementation guide with code examples and patterns.
 
-## Quick Navigation
-
-- **Hub:** [Multi-Thread Hub](00-Index)
-- **PRD:** [01-Multi-Thread-PRD](01-Multi-Thread-PRD)
-- **Plan:** [02-Main-Plan](02-Main-Plan)
-- **Summary:** [03-Executive-Summary](03-Executive-Summary)
-- **Checklist:** [05-Execution-Checklist](05-Execution-Checklist)
-
 ## Architecture Overview
 
 ### System Components
@@ -116,9 +108,3 @@ Errors are collected and fail-fast stops all threads on first error.
 - Ideal work unit: 100ms-1s duration
 - Scalability: Linear with core count (up to work unit count)
 - Memory: ~2MB per thread stack
-
----
-
-**For full checklist:** [05-Execution-Checklist](05-Execution-Checklist)  
-**For quick reference:** [03-Executive-Summary](03-Executive-Summary)  
-**Hub:** [Multi-Thread Hub](00-Index)

@@ -2,14 +2,6 @@
 
 Detailed task-by-task checklist for implementation progress tracking.
 
-## Quick Navigation
-
-- **Hub:** [Multi-Thread Hub](00-Index)
-- **PRD:** [01-Multi-Thread-PRD](01-Multi-Thread-PRD)
-- **Plan:** [02-Main-Plan](02-Main-Plan)
-- **Guide:** [04-Implementation-Guide](04-Implementation-Guide)
-- **Summary:** [03-Executive-Summary](03-Executive-Summary)
-
 ## Phase 1: Threading Framework (Weeks 1-2)
 
 ### TASK-1.1: Create module structure
@@ -215,7 +207,3 @@ Detailed task-by-task checklist for implementation progress tracking.
 - Errors: ✅ Fail-fast with context
 - Compatibility: ✅ 100% backward compatible
 - Tests: ✅ Comprehensive coverage
-
----
-
-**Hub:** [Multi-Thread Hub](00-Index)

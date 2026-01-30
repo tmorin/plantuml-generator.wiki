@@ -2,14 +2,6 @@
 
 Complete 4-phase plan for implementing unified threading architecture.
 
-## Quick Navigation
-
-- **Hub:** [Multi-Thread Hub](00-Index)
-- **PRD:** [01-Multi-Thread-PRD](01-Multi-Thread-PRD)
-- **Summary:** [03-Executive-Summary](03-Executive-Summary)
-- **Technical:** [04-Implementation-Guide](04-Implementation-Guide)
-- **Checklist:** [05-Execution-Checklist](05-Execution-Checklist)
-
 ## Plan Overview
 
 | Phase | Focus               | Tasks | Deliverable           |
@@ -89,9 +81,3 @@ Complete 4-phase plan for implementing unified threading architecture.
 - [ ] Format correct
 - [ ] All APIs documented
 - [ ] No warnings
-
----
-
-**For detailed implementation:** [04-Implementation-Guide](04-Implementation-Guide)  
-**For task tracking:** [05-Execution-Checklist](05-Execution-Checklist)  
-**Hub:** [Multi-Thread Hub](00-Index)
