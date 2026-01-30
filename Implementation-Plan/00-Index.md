@@ -3,14 +3,14 @@
 ## 📋 Plan Documents
 
 ### Quick Start
-- **Start here:** [[Implementation Plan/01-Main-Plan]] - Complete implementation plan with 4 phases and 24 tasks
+- **Start here:** [Implementation Plan - Main Plan](Implementation-Plan-01-Main-Plan) - Complete implementation plan with 4 phases and 24 tasks
 
 ### Navigation
-1. [[Implementation Plan/00-Index]] - This page (navigation guide)
-2. [[Implementation Plan/01-Main-Plan]] - Main implementation plan
-3. [[Implementation Plan/02-Executive-Summary]] - Quick reference and key decisions
-4. [[Implementation Plan/03-Implementation-Guide]] - Detailed technical implementation
-5. [[Implementation Plan/04-Execution-Checklist]] - Task-by-task execution checklist
+1. [Index](Implementation-Plan-00-Index) - This page (navigation guide)
+2. [Main Plan](Implementation-Plan-01-Main-Plan) - Main implementation plan
+3. [Executive Summary](Implementation-Plan-02-Executive-Summary) - Quick reference and key decisions
+4. [Implementation Guide](Implementation-Plan-03-Implementation-Guide) - Detailed technical implementation
+5. [Execution Checklist](Implementation-Plan-04-Execution-Checklist) - Task-by-task execution checklist
 
 ## 🎯 Objectives
 
@@ -29,10 +29,10 @@
 
 ## 🚀 Getting Started
 
-1. Read [[Implementation Plan/01-Main-Plan]] for full scope
-2. Review [[Implementation Plan/02-Executive-Summary]] for key decisions
-3. Study [[Implementation Plan/03-Implementation-Guide]] for technical details
-4. Use [[Implementation Plan/04-Execution-Checklist]] to track progress
+1. Read [Main Plan](Implementation-Plan-01-Main-Plan) for full scope
+2. Review [Executive Summary](Implementation-Plan-02-Executive-Summary) for key decisions
+3. Study [Implementation Guide](Implementation-Plan-03-Implementation-Guide) for technical details
+4. Use [Execution Checklist](Implementation-Plan-04-Execution-Checklist) to track progress
 
 ## 🔧 Architecture
 
@@ -58,12 +58,11 @@
 
 ## 📚 Related Documentation
 
-- **PRD:** [[Multi-Thread-PRD]] - Product requirements document
-- **Main README:** [[Home]] - Project home page
+- **PRD:** [Multi-Thread-PRD](Multi-Thread-PRD) - Product requirements document
+- **Main README:** [Home](Home) - Project home page
 
 ---
 
 **Status:** Ready for Implementation  
 **Version:** 1.0  
 **Created:** 2026-01-30
-
