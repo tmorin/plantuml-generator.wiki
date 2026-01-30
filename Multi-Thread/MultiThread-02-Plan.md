@@ -1,6 +1,4 @@
-# Multi-Threading Implementation Plan
-
-Complete 4-phase plan for implementing unified threading architecture.
+> Complete 4-phase plan for implementing unified threading architecture.
 
 ## Plan Overview
 

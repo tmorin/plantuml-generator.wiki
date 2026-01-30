@@ -1,5 +1,3 @@
-# Unified Multi-threaded Architecture for PlantUML Generator (PRD)
-
 **Document version:** 2.0  
 **Last updated:** 2026-01-30  
 **Status:** In review  

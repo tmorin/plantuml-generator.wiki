@@ -1,36 +1,34 @@
-# Multi-Threading Feature Hub
-
-Central repository for multi-threading implementation planning and documentation.
+> Central repository for multi-threading implementation planning and documentation.
 
 ## 📋 Documentation Structure
 
 | Document                                              | Purpose                                                |
 |-------------------------------------------------------|--------------------------------------------------------|
-| [01-Multi-Thread-PRD](01-Multi-Thread-PRD.md)         | Product requirements and feature specifications        |
-| [02-Main-Plan](02-Main-Plan.md)                       | Complete 4-phase implementation plan (24 tasks)        |
+| [01-Multi-Thread-PRD](MultiThread-01-PRD.md)         | Product requirements and feature specifications        |
+| [02-Main-Plan](MultiThread-02-Plan.md)                       | Complete 4-phase implementation plan (24 tasks)        |
 | [03-Executive-Summary](03-Executive-Summary.md)       | Quick reference with key design decisions              |
-| [04-Implementation-Guide](04-Implementation-Guide.md) | Detailed technical implementation with code examples   |
-| [05-Execution-Checklist](05-Execution-Checklist.md)   | Task-by-task execution checklist for progress tracking |
+| [04-Implementation-Guide](MultiThread-03-Implementation-Guide.md) | Detailed technical implementation with code examples   |
+| [05-Execution-Checklist](MultiThread-04-Execution-Checklist.md)   | Task-by-task execution checklist for progress tracking |
 
 ## 🎯 Quick Start
 
 ### For Reviewers
 
 1. Start with [03-Executive-Summary](03-Executive-Summary.md) for key decisions
-2. Review [01-Multi-Thread-PRD](01-Multi-Thread-PRD.md) for requirements
-3. Check [02-Main-Plan](02-Main-Plan.md) for scope and timeline
+2. Review [01-Multi-Thread-PRD](MultiThread-01-PRD.md) for requirements
+3. Check [02-Main-Plan](MultiThread-02-Plan.md) for scope and timeline
 
 ### For Implementers
 
-1. Read [02-Main-Plan](02-Main-Plan.md) for full overview
-2. Study [04-Implementation-Guide](04-Implementation-Guide.md) for technical details
-3. Use [05-Execution-Checklist](05-Execution-Checklist.md) to track progress
+1. Read [02-Main-Plan](MultiThread-02-Plan.md) for full overview
+2. Study [04-Implementation-Guide](MultiThread-03-Implementation-Guide.md) for technical details
+3. Use [05-Execution-Checklist](MultiThread-04-Execution-Checklist.md) to track progress
 
 ### For Project Managers
 
 1. Review [03-Executive-Summary](03-Executive-Summary.md) for metrics
-2. Track progress with [05-Execution-Checklist](05-Execution-Checklist.md)
-3. Monitor success criteria from [02-Main-Plan](02-Main-Plan.md)
+2. Track progress with [05-Execution-Checklist](MultiThread-04-Execution-Checklist.md)
+3. Monitor success criteria from [02-Main-Plan](MultiThread-02-Plan.md)
 
 ## 📊 Project Overview
 

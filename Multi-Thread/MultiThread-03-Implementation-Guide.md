@@ -1,6 +1,4 @@
-# Multi-Threading Implementation Guide
-
-Detailed technical implementation guide with code examples and patterns.
+> Detailed technical implementation guide with code examples and patterns.
 
 ## Architecture Overview
 

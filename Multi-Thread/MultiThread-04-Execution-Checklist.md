@@ -1,6 +1,4 @@
-# Multi-Threading Execution Checklist
-
-Detailed task-by-task checklist for implementation progress tracking.
+> Detailed task-by-task checklist for implementation progress tracking.
 
 ## Phase 1: Threading Framework (Weeks 1-2)
 
