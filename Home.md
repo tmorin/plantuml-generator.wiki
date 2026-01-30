@@ -2,12 +2,6 @@
 
 Welcome to the PlantUML Generator project wiki.
 
-## 📚 Getting Started
-
-- Installation - How to install PlantUML Generator
-- Usage - How to use the CLI
-- Features - Supported features
-
 ## 📋 Active Projects
 
 ### 🚀 Multi-Threading Implementation
@@ -27,18 +21,6 @@ Implementing a unified multi-threading framework to parallelize work across CLI 
 - 30%+ execution time reduction for diagram generate
 - <10% memory overhead
 - >80% CPU utilization
-
-## 🛠️ Development
-
-- Contributing - How to contribute
-- Building - Build instructions
-- Testing - Testing guide
-
-## ℹ️ Help & Support
-
-- Check the Features page for what's available
-- Review Usage for command-line reference
-- See Contributing for development setup
 
 ---
 

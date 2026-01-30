@@ -3,9 +3,6 @@
 ## Documentation
 
 - [Home](Home)
-- Features
-- Installation
-- Usage
 
 ## Multi-Threading Feature
 
@@ -15,10 +12,3 @@
   - [Executive Summary](Multi-Thread/03-Executive-Summary)
   - [Implementation Guide](Multi-Thread/04-Implementation-Guide)
   - [Execution Checklist](Multi-Thread/05-Execution-Checklist)
-
-## Development
-
-- Contributing
-- Building
-- Testing
-
