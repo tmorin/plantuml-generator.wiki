@@ -52,6 +52,11 @@
 
 ## Success Criteria
 
+### Pull Request
+
+- [ ] The target branch is always "feat/multithreading"
+- [ ] Each PR will be squashed and merged in "feat/multithreading"
+
 ### Performance
 
 - [ ] Library generate: 40%+ execution time reduction
